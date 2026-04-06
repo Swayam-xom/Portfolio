@@ -1,0 +1,247 @@
+@font-face {
+    font-family: f1;
+    src: url(./sf-pro-display_semibold.woff2);
+}
+
+*{
+    font-family: f1;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+body {
+  margin: 0;
+  background: #0b0b0f;
+  color: white;
+}
+
+/* NAV */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 50px;
+  background: rgba(255,255,255,0.05);
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  background: url('./bg.jpg') center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-size: x-large;
+}
+
+.hero-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+
+  background: linear-gradient(135deg, crimson, #8b0000);
+  transition: all 0.3s ease;
+}
+
+/* HOVER */
+.hero-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 0 20px crimson;
+  background: linear-gradient(135deg, #8b0000, crimson);
+}
+
+/* CLICK */
+.hero-btn:active {
+  transform: scale(0.95);
+}
+
+/* PROJECTS */
+#projects {
+  background: #050505;
+  padding: 80px 20px;
+}
+
+/* GRID */
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: rgba(20, 20, 25, 0.9);
+  border: 1px solid rgba(220, 20, 60, 0.2);
+  border-radius: 10px;
+  padding: 20px;
+  transition: 0.4s;
+}
+
+/* IMAGE */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  background: #000;
+  border-radius: 10px;
+}
+
+/* HOVER */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px crimson;
+}
+
+/* BUTTON CONTAINER */
+.project-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* BUTTON (FIXED PROPERLY) */
+.project-buttons a {
+  flex: 1;
+  text-align: center;
+  padding: 10px 0;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #ffffff !important;
+
+  background: linear-gradient(135deg, crimson, #8b0000);
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: all 0.3s ease;
+}
+
+/* HOVER */
+.project-buttons a:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 0 15px crimson;
+  background: linear-gradient(135deg, #8b0000, crimson);
+}
+
+/* CLICK */
+.project-buttons a:active {
+  transform: scale(0.95);
+}
+
+/* REMOVE OLD BUTTON STYLE BUG */
+button {
+  all: pointer;
+}
+
+/* SKILLS */
+#skills {
+  background: linear-gradient(180deg, #050505, #0b0b0f);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.skills-container {
+  max-width: 600px;
+  margin: auto;
+}
+
+.skill {
+  margin: 25px 0;
+}
+
+.skill-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.bar {
+  background: rgba(255,255,255,0.1);
+  height: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, crimson, #8b0000);
+  border-radius: 10px;
+  width: 0;
+  animation: loadSkill 2s forwards;
+}
+
+@keyframes loadSkill {
+  from { width: 0; }
+}
+
+.skill-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.skill-name i {
+  font-size: 20px;
+  color: crimson;
+}
+
+/* CURSOR */
+.cursor {
+  width: 15px;
+  height: 15px;
+  background: crimson;
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 10000;
+}
+
+/* CONTACT */
+#contact {
+  background: #050505;
+  padding: 80px 20px;
+  text-align: center;
+  min-height: 50vh;
+}
+
+#contact h2 {
+  margin-bottom: 30px;
+  font-size: 36px;
+}
+
+.contact-info p {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.contact-info a {
+  color: crimson;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  color: #ff4d6d;
+}

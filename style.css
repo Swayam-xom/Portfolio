@@ -1,0 +1,50 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Glass effect */
+.glass-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+}
+
+/* Buttons */
+.btn-project {
+  padding: 8px 15px;
+  background: linear-gradient(135deg,#38bdf8,#0ea5e9);
+  color: white;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn-project:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #38bdf8;
+}
+
+.btn-project-outline {
+  padding: 8px 15px;
+  border: 2px solid #38bdf8;
+  color: #38bdf8;
+  border-radius: 6px;
+}
+
+/* Cursor */
+.custom-cursor {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #38bdf8;
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+}
+
+.custom-cursor-dot {
+  width: 5px;
+  height: 5px;
+  background: #38bdf8;
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+}

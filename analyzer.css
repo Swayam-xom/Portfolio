@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #020617, #0f172a);
+    color: white;
+    padding: 30px;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.back-btn {
+    background: #06b6d4;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Layout */
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+/* Panels */
+.left, .right {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.left {
+    width: 60%;
+}
+
+.right {
+    width: 40%;
+    text-align: center;
+}
+
+/* Textarea */
+textarea {
+    width: 100%;
+    height: 150px;
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+    background: #1e293b;
+    color: white;
+}
+
+/* Upload */
+.upload {
+    margin-top: 15px;
+    padding: 20px;
+    border: 2px dashed #334155;
+    border-radius: 10px;
+    text-align: center;
+    color: #94a3b8;
+    cursor: pointer;
+}
+
+.upload.dragover {
+    border-color: #06b6d4;
+    background: rgba(6,182,212,0.1);
+}
+
+/* Button */
+.analyze-btn {
+    margin-top: 15px;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #06b6d4, #3b82f6);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.analyze-btn:hover {
+    transform: scale(1.05);
+}
+
+/* Cards */
+.card {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.05);
+}
+
+/* Verdict Colors */
+.verdict.real {
+    border-left: 5px solid #22c55e;
+}
+
+.verdict.fake {
+    border-left: 5px solid #ef4444;
+}
+
+.verdict.uncertain {
+    border-left: 5px solid #facc15;
+}
+
+/* Circle Chart */
+.circle-chart {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: conic-gradient(#06b6d4 0%, #334155 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin-top: 20px;
+}
+
+.chart-text {
+    margin-top: 10px;
+    color: #94a3b8;
+}
+/* ML Prediction Colors */
+.ml.real {
+    border-left: 5px solid #22c55e;
+}
+
+.ml.fake {
+    border-left: 5px solid #ef4444;
+}

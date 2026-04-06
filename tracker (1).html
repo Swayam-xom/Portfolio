@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pro Expense Tracker</title>
+  <link rel="stylesheet" href="tracker.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet"/>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="logo">💰 Expense Tracker</div>
+  <ul class="nav-links">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#dashboard">Dashboard</a></li>
+    <li><a href="#history">History</a></li>
+  </ul>
+</nav>
+
+<!-- ===== HERO SECTION ===== -->
+<section id="hero" class="hero-section">
+  <div class="hero-content">
+    <h1>Manage Your Expenses Smartly 💡</h1>
+    <p>Track your spending, control your budget, and stay financially healthy.</p>
+    <button onclick="scrollToDashboard()">Add Expense</button>
+  </div>
+</section>
+
+<!-- ===== DASHBOARD ===== -->
+<div id="dashboard" class="main">
+  <div class="content">
+    <h1>Dashboard</h1>
+    <div class="cards">
+      <div class="card">
+        <h3>Budget</h3>
+        <p>₹<span id="budget">0</span></p>
+      </div>
+      <div class="card">
+        <h3>Total Expense</h3>
+        <p>₹<span id="expense">0</span></p>
+      </div>
+      <div class="card">
+        <h3>Remaining</h3>
+        <p>₹<span id="remaining">0</span></p>
+      </div>
+    </div>
+
+    <!-- INPUT + ADVICE -->
+    <div class="input-advice-container">
+      <div class="card form-box">
+        <h3>Manage Budget</h3>
+
+        <input type="number" id="budgetInput" placeholder="Set Budget">
+        <button onclick="setBudget()">Set Budget</button>
+
+        <input type="number" id="amount" placeholder="Enter Amount">
+
+        <select id="category">
+          <option>Food</option>
+          <option>Travel</option>
+          <option>Shopping</option>
+          <option>Other</option>
+        </select>
+
+        <button onclick="addExpense()">Add Expense</button>
+      </div>
+
+      <div class="card advice-box">
+        <h3>Smart Advice 💡</h3>
+        <p id="adviceText">Start by setting your budget.</p>
+      </div>
+    </div>
+
+    <!-- GRAPH -->
+    <div class="graph-container">
+      <div class="card big">
+        <h3>Weekly Expenses</h3>
+        <canvas id="barChart"></canvas>
+      </div>
+
+      <div class="card big">
+        <h3>Top Categories</h3>
+        <div class="category-container">
+          <div class="chart-box">
+            <canvas id="donutChart"></canvas>
+          </div>
+          <div class="category-list" id="categoryList"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BOTTOM -->
+    <div class="bottom-container">
+      <div class="card transactions" id="history">
+        <h3>Recent Transactions</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Amount</th>
+              <th>Category</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody id="transactionList"></tbody>
+        </table>
+      </div>
+
+      <div class="card subscriptions">
+        <h3>Subscriptions</h3>
+        <ul id="subscriptionList">
+          <li><i class="ri-netflix-fill"></i> Netflix - ₹149</li>
+          <li><i class="ri-spotify-fill"></i> Spotify - ₹49</li>
+          <li><i class="ri-amazon-fill"></i> Amazon Prime - ₹299</li>
+          <li><i class="ri-home-wifi-fill"></i> WiFi - ₹399</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="tracker.js"></script>
+<script>
+  function scrollToDashboard() {
+    document.getElementById('dashboard').scrollIntoView({ behavior: 'smooth' });
+  }
+</script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>

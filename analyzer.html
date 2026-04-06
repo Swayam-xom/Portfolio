@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Analyzer</title>
+
+<link rel="stylesheet" href="analyzer.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="logo">🤖 AI ANALYZER</div>
+   <button class="back-btn" onclick="window.location.href='fake.html'">
+    ⬅ Back
+</button>
+</div>
+
+<div class="container">
+
+    <!-- LEFT -->
+    <div class="left">
+        <h2>Analyze Content</h2>
+
+        <textarea id="newsInput" placeholder="Paste news or text..."></textarea>
+
+        <!-- Upload -->
+        <div class="upload" id="uploadBox">
+            📂 Drag & Drop File Here or Click
+            <input type="file" id="fileInput" hidden>
+        </div>
+
+        <button class="analyze-btn" onclick="analyze()">Analyze Now</button>
+
+        <!-- RESULT SECTION -->
+        <div id="output">
+
+            <div class="card">
+                <h3>🧠 ML Prediction</h3>
+                <p id="mlResult">-</p>
+            </div>
+
+            <div class="card">
+                <h3>🌐 API Results</h3>
+                <p id="apiResult">-</p>
+            </div>
+
+            <div class="card verdict" id="finalVerdict">
+                <h3>🎯 Final Verdict</h3>
+                <p>-</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+        <h3>AI Confidence</h3>
+
+        <div class="circle-chart" id="chart">
+            <span id="percent">0%</span>
+        </div>
+
+        <p class="chart-text">Prediction Accuracy</p>
+    </div>
+
+</div>
+
+<script src="analyzer.js"></script>
+
+</body>
+</html>

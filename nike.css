@@ -1,0 +1,169 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: f1;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#top{
+    width: 100%;
+    height: 60px;
+    padding-top: 20px;
+    background-color: white;
+    color: white;
+    
+}
+#topbot {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+} 
+#topbot a{
+    text-decoration: none;
+    color: black;
+
+} 
+#icon {
+    display: flex;
+    justify-content: right;
+    gap: 40px;
+    color: black;
+} 
+img{
+    width: 30px;
+    height: 20px;
+    
+}
+#page1{
+    background-color: whitesmoke;
+}
+#page1 h1{
+    text-align: center;
+}
+#page1 h3{
+    text-align: center;
+}
+#shoe{
+    margin: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+#shoes1{
+    height: 400px;
+    width: 100%;
+    background-image: url(https://static.nike.com/a/images/f_auto/dpr_1.3,cs_srgb/h_705,c_limit/40dc9770-53b2-481e-8efe-3a4bd2f3f3c9/nike-just-do-it.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+#shoes2{
+    height: 400px;
+    width: 100%;
+    background-image: url(https://static.nike.com/a/images/f_auto/dpr_1.3,cs_srgb/h_705,c_limit/c4009704-4d0d-454b-a6e3-2aa932128a7c/nike-just-do-it.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#shoe1{
+    margin: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+#shoes3{
+    height: 400px;
+    width: 100%;
+    background-image: url(https://static.nike.com/a/images/f_auto/dpr_1.3,cs_srgb/h_705,c_limit/eed31a43-31cb-414b-83f3-321537cbbbb9/nike-just-do-it.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+#shoes4{
+    height: 400px;
+    width: 100%;
+    background-image: url(https://static.nike.com/a/images/f_auto/dpr_1.3,cs_srgb/h_705,c_limit/b021b24e-9d51-4d89-9917-6f475ebca415/nike-just-do-it.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#tag{
+    height: 12%;
+    width: 100%;
+    padding: 15px;
+    background-color: black;
+     padding-bottom: 15px;
+}
+#tag h3{
+    font-size: 40px;
+    color: white;
+    text-align: center;
+    
+}
+
+#main2{
+    height: 180%;
+    width: 100%;
+    padding: 15px;
+    background-color: rgb(46, 46, 46);
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.card{
+    height: 300px;
+    width: 330px;
+    background-color: white;
+    position: relative;
+    transition: all ease 0.5s;
+    border-radius: 5px;
+
+
+    overflow: hidden;
+}
+.card img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.bottom{
+    height: 30%;
+    width: 100%;
+    position: absolute;
+    background: linear-gradient(transparent,black);
+    bottom: -40%;
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    padding: 20px ;
+    padding-top: 40px;
+}
+.card:hover .bottom{
+    bottom: 0;
+}
+.bottom h4{
+    color: white;
+    font-size: 20px;
+}
+.bottom h3{
+    color: white;
+    font-size: 20px;
+}
+
+#bottombar{
+    width: 100%;
+    height: 60px;
+    background-color: rgb(94, 94, 79);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+
+}
+#bottombar a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    padding: 12px;
+}
